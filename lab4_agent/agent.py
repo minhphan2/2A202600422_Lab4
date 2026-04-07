@@ -73,7 +73,7 @@ graph = builder.compile()
 
 if __name__ == "__main__":
     print("="*60)
-    print("Trợ lí du lịch Viettravel - Sẵn sàng phục vụ")
+    print("Trợ lí du lịch TravelBuddy - Sẵn sàng phục vụ")
     print("="*60)
     print("Nhập 'exit' để thoát")
     print("="*60)
@@ -88,6 +88,6 @@ if __name__ == "__main__":
         print("\nThinking...")
         result = graph.invoke({"messages": [("human", user_input)]})
         final=result["messages"][-1]
-        print(f"\nViettravel: {final.content}")
+        print(f"\nTravelBuddy: {final.content}")
         
         logger.info(f"Agent phản hồi: {final.content}")

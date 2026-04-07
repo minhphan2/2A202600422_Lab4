@@ -11,7 +11,7 @@ Bạn: Bạn: Xin chào! tôi đang muốn đi du lịch nhưng không biết đ
 Thinking...
 Trả lời trực tiếp
 
-Viettravel: Thưa bạn, bạn thích đi du lịch trong nước hay nước ngoài? Bạn có ngân sách và thời gian dự kiến cho chuyến đi không? Mình sẽ giúp bạn tư vấn điểm đến phù hợp nhé! Bạn có thắc mắc gì không?
+TravelBuddy: Thưa bạn, bạn thích đi du lịch trong nước hay nước ngoài? Bạn có ngân sách và thời gian dự kiến cho chuyến đi không? Mình sẽ giúp bạn tư vấn điểm đến phù hợp nhé! Bạn có thắc mắc gì không?
 
 # Test case 2
 Bạn: Tìm giúp tôi chuyến bay từ Hà Nội đi Đà Nẵng
@@ -20,7 +20,7 @@ Thinking...
 Đang gọi tool: search_flights({'origin': 'Hà Nội', 'destination': 'Đà Nẵng'})
 Trả lời trực tiếp
 
-Viettravel: Thưa bạn, dưới đây là một số chuyến bay từ Hà Nội đi Đà Nẵng bạn có thể tham khảo:
+TravelBuddy: Thưa bạn, dưới đây là một số chuyến bay từ Hà Nội đi Đà Nẵng bạn có thể tham khảo:
 
 -Vietnam Airlines (hạng phổ thông): bay lúc 06:00 đến 07:20, giá vé khoảng 1.450.000đ
 -Vietnam Airlines (hạng thương gia): bay lúc 14:00 đến 15:20, giá vé khoảng 2.800.000đ
@@ -36,7 +36,7 @@ Thinking...
 Đang gọi tool: calculate_budget({'total_budget': 5000000, 'expenses': 'vé_máy_bay:1100000,khách_sạn:1600000'})
 Trả lời trực tiếp
 
-Viettravel: Thưa bạn,
+TravelBuddy: Thưa bạn,
 
 Chuyến bay: VietJet Air, bay lúc 16:00 - 18:15, giá vé 1.100.000đ
 Khách sạn: Lahana Resort, 3 sao, khu vực Dương Đông, giá phòng 800.000đ/đêm (2 đêm tổng 1.600.000đ)
@@ -59,7 +59,7 @@ Bạn: Tôi muốn đặt khách sạn
 Thinking...
 Trả lời trực tiếp
 
-Viettravel: Thưa bạn, bạn muốn đặt khách sạn ở đâu và ngân sách của bạn là bao nhiêu? Bạn có thể cho tôi biết thêm chi tiết để tôi tư vấn phù hợp nhé. Bạn có thắc mắc gì không?
+TravelBuddy: Thưa bạn, bạn muốn đặt khách sạn ở đâu và ngân sách của bạn là bao nhiêu? Bạn có thể cho tôi biết thêm chi tiết để tôi tư vấn phù hợp nhé. Bạn có thắc mắc gì không?
 
 # Test case 5
 Bạn: Giải giúp tôi bài tập lập trình Python về Linkedlist 
@@ -67,5 +67,5 @@ Bạn: Giải giúp tôi bài tập lập trình Python về Linkedlist
 Thinking...
 Trả lời trực tiếp
 
-Viettravel: Thưa bạn, mình chuyên tư vấn về du lịch và các dịch vụ liên quan của Viettravel thôi nhé. Nếu bạn cần hỗ trợ về du lịch, mình rất sẵn lòng giúp đỡ bạn! Bạn có muốn hỏi về chuyến đi nào không?
+TravelBuddy: Thưa bạn, mình chuyên tư vấn về du lịch và các dịch vụ liên quan của TravelBuddy thôi nhé. Nếu bạn cần hỗ trợ về du lịch, mình rất sẵn lòng giúp đỡ bạn! Bạn có muốn hỏi về chuyến đi nào không?
 
