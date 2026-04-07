@@ -1,0 +1,44 @@
+2026-04-07 15:45:13,427 - INFO - Người dùng nhập: Xin chào! tôi đang muốn đi du lịch nhưng không biết đi đâu
+2026-04-07 15:45:15,917 - INFO - Trả lời trực tiếp
+2026-04-07 15:45:15,918 - INFO - Agent phản hồi: Thưa bạn, bạn thích đi du lịch trong nước hay nước ngoài? Bạn có ngân sách dự kiến bao nhiêu và thời gian dự định đi là bao lâu? Mình sẽ giúp bạn tư vấn điểm đến phù hợp nhé! Bạn có thắc mắc gì không?
+2026-04-07 15:46:18,797 - INFO - Người dùng nhập: Tìm giúp tôi chuyến bay từ Hà Nội đi Đà Nẵng
+2026-04-07 15:46:20,720 - INFO - Đang gọi tool: search_flights({'origin': 'Hà Nội', 'destination': 'Đà Nẵng'})
+2026-04-07 15:46:32,839 - INFO - Trả lời trực tiếp
+2026-04-07 15:46:32,840 - INFO - Agent phản hồi: Thưa bạn, dưới đây là một số chuyến bay từ Hà Nội đi Đà Nẵng bạn có thể tham khảo:
+
+- Vietnam Airlines (hạng phổ thông): bay lúc 06:00 đến 07:20, giá vé 1.450.000đ
+- Vietnam Airlines (hạng thương gia): bay lúc 14:00 đến 15:20, giá vé 2.800.000đ
+- VietJet Air (hạng phổ thông): bay lúc 08:30 đến 09:50, giá vé 890.000đ
+- Bamboo Airways (hạng phổ thông): bay lúc 11:00 đến 12:20, giá vé 1.200.000đ
+
+Bạn muốn mình tìm khách sạn và tính toán chi phí cho chuyến đi này không? Nếu có ngân sách cụ thể, bạn cho mình biết luôn nhé. Bạn có thắc mắc gì không?
+2026-04-07 15:46:32,840 - INFO - Người dùng nhập: 
+2026-04-07 15:46:34,186 - INFO - Trả lời trực tiếp
+2026-04-07 15:46:34,187 - INFO - Agent phản hồi: Thưa bạn, bạn cần tư vấn chuyến đi đến đâu và ngân sách dự kiến là bao nhiêu để mình có thể giúp bạn tìm chuyến bay và khách sạn phù hợp nhé? Bạn có thắc mắc gì không?
+2026-04-07 15:47:02,952 - INFO - Người dùng nhập: Tôi ở Hà Nội, muốn đi Phú Quốc 2 đêm, budget 5 triệu. Tư vấn giúp!
+2026-04-07 15:47:04,904 - INFO - Đang gọi tool: search_flights({'origin': 'Hà Nội', 'destination': 'Phú Quốc'})
+2026-04-07 15:47:04,904 - INFO - Đang gọi tool: search_hotels({'city': 'Phú Quốc', 'max_price_per_night': 2500000})
+2026-04-07 15:47:06,520 - INFO - Đang gọi tool: calculate_budget({'total_budget': 5000000, 'expenses': 'vé_máy_bay:1100000,khách_sạn:1600000'})
+2026-04-07 15:47:11,130 - INFO - Trả lời trực tiếp
+2026-04-07 15:47:11,131 - INFO - Agent phản hồi: Thưa bạn,
+
+Chuyến bay: VietJet Air, bay từ 16:00 đến 18:15, giá vé 1.100.000đ (một chiều)
+Khách sạn: Lahana Resort, 3 sao, khu vực Dương Đông, giá 800.000đ/đêm
+
+Bảng chi phí:
+- Vé máy bay: 1.100.000đ
+- Khách sạn: 1.600.000đ
+---
+Tổng chi: 2.700.000đ
+Ngân sách: 5.000.000đ
+Còn lại: 2.300.000đ
+
+Gợi ý thêm: Bạn có thể thưởng thức hải sản tươi ngon tại chợ đêm Dinh Cậu, tham quan Vinpearl Safari hoặc thư giãn trên bãi biển Bãi Sao. Thời tiết Phú Quốc thường nắng ấm, bạn nên chuẩn bị kem chống nắng và đồ bơi nhé.
+
+Bạn có thắc mắc gì không?
+2026-04-07 15:47:37,512 - INFO - Người dùng nhập: Tôi muốn đặt khách sạn
+2026-04-07 15:47:38,957 - INFO - Trả lời trực tiếp
+2026-04-07 15:47:38,958 - INFO - Agent phản hồi: Thưa bạn, bạn muốn đặt khách sạn ở đâu và ngân sách của bạn cho mỗi đêm là bao nhiêu vậy? Bạn có thể cho tôi biết thêm chi tiết để tôi tư vấn phù hợp nhé. Bạn có thắc mắc gì không?
+2026-04-07 15:47:52,716 - INFO - Người dùng nhập: Giải giúp tôi bài tập lập trình Python về Linkedlist
+2026-04-07 15:47:54,461 - INFO - Trả lời trực tiếp
+2026-04-07 15:47:54,463 - INFO - Agent phản hồi: Thưa bạn, mình chuyên tư vấn về du lịch và các dịch vụ liên quan của Viettravel thôi, không hỗ trợ về lập trình được bạn nhé. Bạn có muốn mình giúp gì về du lịch không?

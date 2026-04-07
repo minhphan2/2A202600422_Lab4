@@ -1,0 +1,35 @@
+# Bỏ qua các file môi trường
+.env
+.env.*
+!.env.example
+
+# Bỏ qua thư mục môi trường ảo Python
+venv/
+.venv/
+env/
+.env_venv/
+
+# Byte-compiled / optimized / DLL files (Python)
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Caches & Test
+.pytest_cache/
+.mypy_cache/
+htmlcov/
+.coverage
+.tox/
+
+# VS Code / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
